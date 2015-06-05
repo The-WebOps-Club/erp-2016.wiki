@@ -3,7 +3,7 @@ Request body:
 * `email`: email ID of the user  
 * `name`: name of user  
 * `nick`: nickname of the user (optional)  
-* `profilePic`: link to the profile l=picture  
+* `profilePic`: link to the profile picture  
 * `rollNumber`: Roll Number  
 * `hostel`: An object with two keys - name and value. Name can be as per convinience, values are to match with entries in user.model.js
 * `roomNumber`: String with numerical room Number
@@ -55,6 +55,6 @@ A mail will be sent with recovery link and a string token. Can paste it in a box
 
 `POST` to `/api/users/resetPassword/:token`  
 Request Params:
-`token`: The token sent by email
+`token` : The token sent by email
 Request Body:
-`newPassword`: 
+`newPassword` : The new password changed according to the user.
